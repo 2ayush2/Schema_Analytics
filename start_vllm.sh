@@ -1,0 +1,12 @@
+python -m vllm.entrypoints.openai.api_server \
+    --model showlab/ShowUI-2B \
+    --host 0.0.0.0 \
+    --port 8000 \
+    --dtype float16 \
+    --gpu-memory-utilization 0.90 \
+    --max-model-len 4096 \
+    --max-num-batched-tokens 8192 \
+    --trust-remote-code \
+    --enforce-eager \
+    --disable-log-requests \
+    --seed 42

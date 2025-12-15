@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.venv
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+.Identifier
+*:Zone.Identifier
+
+# vLLM / Model weights
+*.safetensors
+*.bin
+*.pt
+
+# System
+.DS_Store
